@@ -2,7 +2,7 @@
 
 - [x] fs
 
-- [ ] path
+- [x] path
 
 - [ ] http
 

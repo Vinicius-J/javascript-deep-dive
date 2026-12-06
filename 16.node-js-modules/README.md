@@ -10,7 +10,7 @@
 
 - [x] crypto
 
-- [ ] events
+- [x] events
 
 - [ ] stream
 

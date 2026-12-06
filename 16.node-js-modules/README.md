@@ -8,7 +8,7 @@
 
 - [ ] url
 
-- [ ] crypto
+- [x] crypto
 
 - [ ] events
 
